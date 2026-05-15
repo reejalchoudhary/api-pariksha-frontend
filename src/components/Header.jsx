@@ -21,7 +21,6 @@ export default function Header() {
     triggerFlicker();
   };
 
-  // 🔥 Scroll spy
   useEffect(() => {
     const observer = new IntersectionObserver(
       entries => {
@@ -42,7 +41,6 @@ export default function Header() {
     return () => observer.disconnect();
   }, []);
 
-  // 🔥 Flicker every 10 seconds
   useEffect(() => {
     const interval = setInterval(() => {
       triggerFlicker();
@@ -60,16 +58,14 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white/70 backdrop-blur border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
 
-         {/* LOGO */}
-<div className="flex items-center gap-2">
-  <img
-    src={logo}
-    alt="Logo"
-    className="h-36 w-auto object-contain"
-  />
-</div>
+    <div className="flex items-center gap-2">
+      <img
+        src={logo}
+        alt="Logo"
+        className="h-36 w-auto object-contain"
+      />
+    </div>
 
-        {/* DESKTOP NAV */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
           {SECTIONS.map(item => {
             const isActive = active === item.id;
@@ -88,7 +84,6 @@ export default function Header() {
           })}
         </nav>
 
-        {/* CTA */}
         <button
           onClick={() => scrollTo("test-api")}
           className="hidden md:block bg-indigo-500 text-white px-5 py-2 rounded-lg text-sm font-semibold hover:scale-105 transition"
@@ -96,7 +91,6 @@ export default function Header() {
           Start Testing
         </button>
 
-        {/* MOBILE */}
         <button className="md:hidden" onClick={() => setOpen(!open)}>
           <Menu />
         </button>
@@ -105,9 +99,6 @@ export default function Header() {
   );
 }
 
-/* ===============================
-   🎯 MAGNETIC + FLICKER BUTTON
-   =============================== */
 function MagneticButton({ children, onClick, active, flicker, gradient }) {
   const ref = useRef(null);
   const [pos, setPos] = useState({ x: 0, y: 0 });
@@ -134,7 +125,6 @@ function MagneticButton({ children, onClick, active, flicker, gradient }) {
     >
       {active && (
         <>
-          {/* 🌈 Glow */}
           <span
             className={`
               absolute inset-0 -z-10 rounded-lg blur-md opacity-80

@@ -34,7 +34,6 @@ export default function Footer() {
   return (
     <footer className="relative py-10 bg-gradient-to-br from-slate-50 via-blue-50 to-purple-50 border-t border-slate-200 overflow-hidden">
 
-      {/* floating emojis */}
       <span className="absolute top-4 left-10 opacity-20 animate-bounce">💻</span>
       <span className="absolute top-6 right-1/4 opacity-20 animate-bounce">⚡</span>
       <span className="absolute bottom-6 left-1/4 opacity-20 animate-bounce">🎨</span>
@@ -43,7 +42,6 @@ export default function Footer() {
       <div className="relative z-10 max-w-6xl mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
 
-          {/* LEFT */}
           <div className="text-center md:text-left">
             <p className="flex items-center justify-center md:justify-start gap-2 text-sm text-slate-600">
               Built with <Heart className="w-4 h-4 text-red-500 fill-red-500" />
@@ -54,7 +52,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* CENTER */}
           <div className="flex items-center gap-4">
             {socialLinks.map((item) => {
               const Icon = item.icon;
@@ -72,7 +69,6 @@ export default function Footer() {
             })}
           </div>
 
-          {/* RIGHT */}
           <div className="flex flex-col items-center md:items-end gap-2">
             <div className="flex gap-2">
               <span className="px-3 py-1 text-[10px] bg-blue-100 text-blue-700 border border-blue-300 rounded-full flex items-center gap-1">

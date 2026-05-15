@@ -6,18 +6,15 @@ export default function Hero() {
       id="home"
       className="pt-24 pb-40 bg-slate-50 relative overflow-hidden"
     >
-      {/* soft background glow */}
       <div className="absolute inset-0 flex justify-center">
         <div className="w-[900px] h-[400px] bg-gradient-to-r from-indigo-400/20 via-purple-400/20 to-pink-400/20 blur-3xl rounded-full" />
       </div>
 
       <div className="relative max-w-6xl mx-auto text-center px-6">
-        {/* badge */}
         <span className="inline-block mb-4 px-4 py-1.5 rounded-full bg-indigo-100 text-indigo-600 text-sm font-medium">
           Free & Open Source API Testing Tool
         </span>
 
-        {/* heading */}
         <h1 className="text-5xl font-extrabold text-slate-900 leading-tight">
           Test, Debug & Understand{" "}
           <span className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">
@@ -26,13 +23,11 @@ export default function Hero() {
           Instantly
         </h1>
 
-        {/* subtitle */}
         <p className="mt-6 text-lg text-slate-600 max-w-2xl mx-auto">
           A clean and beginner-friendly API testing tool for developers. Build,
           test, and debug your REST APIs with confidence.
         </p>
 
-        {/* buttons */}
         <div className="mt-8 flex justify-center gap-4">
           <button
             onClick={() =>
@@ -57,10 +52,8 @@ export default function Hero() {
           </button>
         </div>
 
-        {/* ===== API PREVIEW ===== */}
         <div className="mt-20 flex justify-center">
           <div className="w-full max-w-6xl rounded-2xl bg-white shadow-[0_40px_80px_-20px_rgba(0,0,0,0.25)] border overflow-hidden">
-            {/* TOP BAR */}
             <div className="flex items-center justify-between px-6 py-4 border-b bg-gradient-to-r from-slate-50 to-white">
               <div className="flex gap-2">
                 <span className="w-3 h-3 rounded-full bg-red-400" />
@@ -78,9 +71,7 @@ export default function Hero() {
               <div />
             </div>
 
-            {/* BODY */}
             <div className="grid grid-cols-2">
-              {/* LEFT – REQUEST */}
               <div className="p-8 border-r bg-white">
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
@@ -134,7 +125,6 @@ export default function Hero() {
                 </div>
               </div>
 
-              {/* RIGHT – RESPONSE */}
               <div className="p-8 bg-slate-50">
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-3">
@@ -161,7 +151,6 @@ export default function Hero() {
                   <span className="pb-2 text-slate-500">📋 Headers</span>
                 </div>
 
-                {/* RESPONSE CODE */}
                 <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 p-6 text-[13px] font-mono mb-6">
                   <div className="space-y-1 leading-relaxed">
                     <div className="text-slate-400">{'{'}</div>
@@ -242,7 +231,6 @@ export default function Hero() {
                   </div>
                 </div>
 
-                {/* METRICS */}
                 <div className="grid grid-cols-3 gap-4">
                   <div className="rounded-xl bg-blue-50 p-4 text-center">
                     <p className="text-xs text-slate-500">STATUS</p>
@@ -269,7 +257,6 @@ export default function Hero() {
             </div>
           </div>
         </div>
-        {/* ===== END PREVIEW ===== */}
       </div>
     </section>
   );

@@ -12,12 +12,10 @@ export default function RequestEditor({
 }) {
   return (
     <div className="border rounded-xl bg-white">
-      {/* Section Header */}
       <div className="px-5 py-3 border-b bg-slate-50 rounded-t-xl">
         <h3 className="text-sm font-semibold text-slate-800">Request</h3>
       </div>
 
-      {/* Tabs */}
       <Tabs.Root defaultValue="headers" className="px-5 py-4">
         <Tabs.List className="flex gap-8 border-b text-sm font-medium">
           <Tabs.Trigger
@@ -41,18 +39,14 @@ export default function RequestEditor({
             Body
           </Tabs.Trigger>
         </Tabs.List>
-
-        {/* HEADERS */}
         <Tabs.Content value="headers" className="pt-4">
           <KeyValueEditor data={headers} setData={setHeaders} />
         </Tabs.Content>
 
-        {/* PARAMS */}
         <Tabs.Content value="params" className="pt-4">
           <KeyValueEditor data={params} setData={setParams} />
         </Tabs.Content>
 
-        {/* BODY */}
         <Tabs.Content value="body" className="pt-4">
           {method === "GET" ? (
             <div className="text-sm text-slate-400">

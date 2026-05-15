@@ -20,14 +20,12 @@ export default function ApiTester() {
   );
   const [activeTab, setActiveTab] = useState("body");
 
-  // 🔽 NEW: inline URL error state
   const [urlError, setUrlError] = useState("");
 
   const buildObj = arr =>
     Object.fromEntries(arr.filter(i => i.key).map(i => [i.key, i.value]));
 
   const send = async () => {
-    // 🔽 INLINE ERROR INSTEAD OF ALERT
     if (!url.trim()) {
       setUrlError("Please enter a request URL");
       return;
@@ -85,11 +83,8 @@ export default function ApiTester() {
       direction="horizontal"
       className="h-[620px] bg-white rounded-2xl shadow-xl overflow-hidden"
     >
-      {/* ================= LEFT : REQUEST ================= */}
       <Panel defaultSize={45}>
         <div className="h-full flex flex-col">
-
-          {/* Header */}
           <div className="px-6 py-4 border-b bg-slate-50">
             <h3 className="font-semibold text-slate-800">Request</h3>
             <p className="text-xs text-slate-500">
@@ -97,7 +92,6 @@ export default function ApiTester() {
             </p>
           </div>
 
-          {/* Content */}
           <div className="p-6 flex-1 overflow-auto space-y-2">
             <RequestHistory
               history={history}
@@ -117,7 +111,6 @@ export default function ApiTester() {
               }}
             />
 
-            {/* URL INPUT */}
             <input
               value={url}
               onChange={e => {
@@ -130,7 +123,6 @@ export default function ApiTester() {
               }`}
             />
 
-            {/* 🔽 INLINE ERROR MESSAGE */}
             {urlError && (
               <p className="text-xs text-red-500 mt-1">
                 {urlError}
@@ -179,7 +171,6 @@ export default function ApiTester() {
 
       <PanelResizeHandle className="w-1 bg-slate-200 hover:bg-indigo-400 transition-all duration-200 cursor-col-resize" />
 
-      {/* ================= RIGHT : RESPONSE ================= */}
       <Panel defaultSize={55}>
         <div className="h-full flex flex-col">
 

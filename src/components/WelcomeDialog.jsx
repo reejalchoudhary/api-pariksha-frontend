@@ -16,28 +16,19 @@ export default function WelcomeDialog() {
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
       <div className="relative w-full max-w-lg bg-gradient-to-br from-white via-blue-50 to-purple-50 rounded-3xl shadow-2xl p-8 border-4 border-blue-300 overflow-hidden">
-
-        {/* Gradient strips */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-pink-400 via-purple-400 to-blue-400" />
         <div className="absolute bottom-0 left-0 right-0 h-2 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400" />
-
-        {/* Floating emojis */}
         <div className="absolute top-4 left-4 text-4xl animate-bounce">⭐</div>
         <div className="absolute top-8 right-8 text-3xl animate-bounce">🎨</div>
         <div className="absolute bottom-8 left-8 text-3xl animate-bounce">🚀</div>
         <div className="absolute bottom-4 right-12 text-2xl animate-bounce">✨</div>
-
-        {/* Content */}
         <div className="relative z-10 flex flex-col items-center text-center space-y-6">
-
-          {/* Unicorn */}
           <div className="relative">
             <div className="text-8xl animate-bounce">🦄</div>
             <div className="absolute -top-2 -right-2 text-3xl animate-spin">✨</div>
             <div className="absolute -bottom-2 -left-2 text-3xl animate-ping">💫</div>
           </div>
 
-          {/* Text */}
           <div className="space-y-3">
             <h2 className="text-3xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
               Howdy, Code Explorer! 🎉
@@ -54,7 +45,6 @@ export default function WelcomeDialog() {
             </p>
           </div>
 
-          {/* Bug box */}
           <div className="relative w-full rounded-2xl border-4 border-dashed border-purple-300 bg-white/80 p-6 shadow-xl space-y-3">
             <div className="absolute -top-3 -left-3 text-4xl -rotate-12">🐛</div>
             <div className="absolute -top-3 -right-3 text-4xl rotate-12">🔧</div>
@@ -84,7 +74,6 @@ export default function WelcomeDialog() {
             </div>
           </div>
 
-          {/* CTA */}
           <button
             onClick={() => setIsOpen(false)}
             className="group relative w-full rounded-2xl py-4 px-6 text-lg font-bold text-white bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 hover:shadow-2xl transition-all duration-200 overflow-hidden"

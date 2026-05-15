@@ -59,8 +59,6 @@ export default function Features() {
   return (
     <section id="features" className="py-28 bg-white">
       <div className="max-w-7xl mx-auto px-6">
-
-        {/* HEADER */}
         <div className="text-center mb-16">
           <h2 className="text-4xl font-extrabold text-slate-900">
             Powerful Features
@@ -70,7 +68,6 @@ export default function Features() {
           </p>
         </div>
 
-        {/* GRID */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
           {features.map((f, i) => {
             const Icon = f.icon;
@@ -86,7 +83,6 @@ export default function Features() {
                   hover:ring-1 ${c.ring}
                 `}
               >
-                {/* ICON */}
                 <div
                   className={`
                     w-12 h-12 rounded-xl flex items-center justify-center mb-6
@@ -98,7 +94,6 @@ export default function Features() {
                   <Icon className={`${c.text}`} size={22} />
                 </div>
 
-                {/* TEXT */}
                 <h3 className="text-xl font-semibold text-slate-900 mb-3">
                   {f.title}
                 </h3>

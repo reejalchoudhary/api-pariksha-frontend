@@ -5,7 +5,6 @@ import {
   AlertTriangle
 } from "lucide-react";
 
-/* 🔥 FAST: outline + shadow (NO ring, NO lag) */
 const styles = {
   success:
     "bg-green-50 text-green-600 outline outline-2 outline-transparent hover:outline-green-400 hover:shadow-[0_12px_30px_rgba(34,197,94,0.25)]",

@@ -12,24 +12,20 @@ export default function App() {
       <WelcomeDialog />
       <Header />
 
-      {/* HOME */}
       <section id="home">
         <Hero />
       </section>
 
-      {/* HOW IT WORKS */}
       <section id="how">
         <HowItWorks />
       </section>
 
-      {/* ===== TEST YOUR API (FIGMA STYLE) ===== */}
       <section
         id="test-api"
         className="py-28 bg-slate-50 scroll-mt-20"
       >
         <div className="max-w-7xl mx-auto px-6">
 
-          {/* Heading */}
           <div className="text-center mb-14">
             <h2 className="text-4xl font-bold text-slate-900">
               Test Your API
@@ -40,16 +36,13 @@ export default function App() {
             </p>
           </div>
 
-          {/* API Tester Card */}
           <div className="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
             <ApiTester />
           </div>
 
         </div>
       </section>
-      {/* ===== END TEST YOUR API ===== */}
 
-      {/* FEATURES */}
       <section id="features">
         <Features />
       </section>
